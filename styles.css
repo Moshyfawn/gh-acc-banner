@@ -1,0 +1,19 @@
+#gh-account-banner {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 24px;
+  background: var(--button-primary-bgColor-active);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 999999;
+  box-shadow: var(--shadow-inset);
+}
+
+.gh-account-banner-text {
+  color: var(--color-text-white);
+  font-weight: 500;
+  letter-spacing: 0.3px;
+}
